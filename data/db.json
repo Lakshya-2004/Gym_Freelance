@@ -1,0 +1,25 @@
+{
+  "leads": [
+    {
+      "id": "61153db0-03cb-4b16-b44b-aa6a9aa354ca",
+      "name": "Lakshya Ghanghoriya",
+      "email": "23cs10la77@mitsgwl.ac.in",
+      "phone": "07000058446",
+      "goal": "Fat loss",
+      "message": "New Comment Made",
+      "createdAt": "2026-05-27T08:54:26.291Z"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "5678ba45-2638-4884-ac01-8e5e3a64df52",
+      "name": "Lakshya Ghanghoriya",
+      "email": "23cs10la77@mitsgwl.ac.in",
+      "planId": "pro",
+      "planName": "Pro Athlete",
+      "price": 2499,
+      "status": "pending",
+      "createdAt": "2026-05-27T08:54:02.122Z"
+    }
+  ]
+}
