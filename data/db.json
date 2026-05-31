@@ -1,6 +1,33 @@
 {
   "leads": [
     {
+      "id": "be66d533-b680-4045-9da6-1068efbe3407",
+      "name": "dummy10",
+      "email": "dummy10@gmail.com",
+      "phone": "9876543210",
+      "goal": "Fat loss",
+      "message": "dummy10",
+      "createdAt": "2026-05-31T18:15:53.651Z"
+    },
+    {
+      "id": "4b4fc5f4-2bcd-45c1-8bae-7d538d56dc61",
+      "name": "test01",
+      "email": "dummy@gmail.com",
+      "phone": "1234567890",
+      "goal": "Sports performance",
+      "message": "dummycomment",
+      "createdAt": "2026-05-31T17:52:51.522Z"
+    },
+    {
+      "id": "26c6274a-99f0-4db2-b08e-cf7dc36887b8",
+      "name": "Lakshya Ghanghoriya",
+      "email": "kumarirajm446@gmail.com",
+      "phone": "07000058446",
+      "goal": "Mobility & recovery",
+      "message": "test.data",
+      "createdAt": "2026-05-31T17:37:14.476Z"
+    },
+    {
       "id": "61153db0-03cb-4b16-b44b-aa6a9aa354ca",
       "name": "Lakshya Ghanghoriya",
       "email": "23cs10la77@mitsgwl.ac.in",
@@ -11,6 +38,36 @@
     }
   ],
   "memberships": [
+    {
+      "id": "c8cb0cc4-62d6-4408-8a08-61f044173307",
+      "name": "dummy",
+      "email": "dummy@gmail.com",
+      "planId": "starter",
+      "planName": "Starter",
+      "price": 1499,
+      "status": "pending",
+      "createdAt": "2026-05-31T18:15:07.547Z"
+    },
+    {
+      "id": "0c5da85c-3f15-4881-8e2c-085bee95b195",
+      "name": "testname",
+      "email": "test@gmail.com",
+      "planId": "starter",
+      "planName": "Starter",
+      "price": 1499,
+      "status": "pending",
+      "createdAt": "2026-05-31T17:51:48.131Z"
+    },
+    {
+      "id": "292ad846-1996-41f4-9c6e-5699571cbb3d",
+      "name": "testdata",
+      "email": "kumarirajm446@gmail.com",
+      "planId": "pro",
+      "planName": "Pro Athlete",
+      "price": 2499,
+      "status": "pending",
+      "createdAt": "2026-05-31T17:36:55.346Z"
+    },
     {
       "id": "5678ba45-2638-4884-ac01-8e5e3a64df52",
       "name": "Lakshya Ghanghoriya",
